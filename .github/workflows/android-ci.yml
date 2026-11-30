@@ -2,7 +2,7 @@ name: Android CI
 
 on:
   push:
-    branches: [ main, master, develop ]
+    branches: [ ana, main, master, develop ]
     paths:
       - 'app/**'
       - 'build.gradle.kts'
