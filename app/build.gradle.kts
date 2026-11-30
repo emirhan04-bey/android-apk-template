@@ -1,6 +1,6 @@
 plugins {
-    id("com.android.application")
-    id("org.jetbrains.kotlin.android")
+    namespace = "com.sevgi.rutin"
+applicationId = "com.sevgi.rutin"
 }
 
 android {
